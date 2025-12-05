@@ -1,0 +1,121 @@
+.education{
+  background: #141414;
+  color: #ffff;
+}
+
+.education-conteiner{
+  max-width: 1200px;
+  padding: 40px 20px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 100px;
+}
+
+.education-conteiner .sub-title{
+  color: #4D4D4D;
+  justify-self: center;
+  align-self: center;
+}
+
+.edutation-text{
+  font-size: 1.5rem;
+  line-height: 1.33;
+  margin-bottom: 4rem;
+  max-width: 30ch;
+  color: #a3a3a3;
+}
+
+.edutation-text strong{
+  color: #fff;
+}
+
+.college-list{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin-bottom: 3.75rem;
+
+}
+
+.college{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background:#000000;
+  padding: 1.25rem;
+  border-radius: 4px;
+  
+}
+
+.college-type{
+  font-size: .875rem;
+  text-transform: uppercase;
+  color: #a3a3a3;
+  margin-bottom: 10px;  
+}
+
+.college-course{
+  flex: 1;
+  font-size: 1.125rem;
+  line-height: 1.4;
+  margin-bottom: 2.5rem;
+  position: relative;
+}
+
+.college-course::before{
+
+  content: "";
+  width: 4px;
+  height: 20px;
+  display: block;
+  background: linear-gradient(#b6f829, #c7dd0a);
+  position: absolute;
+  left: -24px;
+ 
+}
+
+
+.college-name{
+  font-size: 1.125rem;
+  color: #a3a3a3;
+}
+
+.languagem{
+  
+h3{
+  font-size: .875rem;
+  line-height: 1.4;
+  color: #8f8f8f;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+h3::before{
+  display: block;
+  content: "";
+  width: 20px;
+  height: 20px;
+  background: url("../img/idiomas.svg") no-repeat center center;
+  position: absolute;
+  left: -36px;
+}
+
+}
+
+.languagem li{
+  font-size: 1.125 rem;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.languagem span {
+  color: #8f8f8f;
+}
+
+.languagem-list li{
+  display: flex;
+  justify-content: space-between;
+} 
+

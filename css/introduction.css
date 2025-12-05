@@ -17,13 +17,50 @@
 }
 
 
-h2::before {
-  content: url("/img/detalhe.svg");
-  display: inline-block;
+.apresentation h2::before {
+  content: "";
+  display: block;
+  width: 130px;
+  height: 100px;
+  background: url("../img/detalhe.svg") no-repeat center;
   position: absolute;
-  width: 30px;
-  height: 30px;
   top: -30px;
   left: -50px;
   z-index: -1;
+}
+
+.apresentation p{
+  font-size: 1.25rem;
+  color: #525252;
+}
+
+@media (max-width: 800px){
+
+  .apresentation h2::before {
+    width: 30px;
+    height: 10px;
+    top: -10px;
+    left: 4px;
+  }
+
+  .first-section{grid-template-columns: 1fr 1fr;}
+
+  .apresentation h2{
+    font-size: 3rem;
+  }
+}
+
+@media(max-width: 600px){
+  .first-section{
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .img-perfil{
+    max-width: 40%;
+  }
+
+  .apresentation h2{
+    font-size: 2rem;
+  }
 }

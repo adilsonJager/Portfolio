@@ -1,44 +1,5 @@
 @import './global.css';
 @import './header.css';
 @import './introduction.css';
-
-/* 
-.first-section {
-  display:flex;
-  margin-top: 6rem;
-  justify-items: center;
-  justify-content: space-between;
-
-
-  .apresentation > h2 {
-    font-size: 4rem;
-    position: relative;
-    word-break: break-all;
-  }
-}
-
-h2::before {
-  content: url("/img/detalhe.svg");
-  display: inline-block;
-  position: absolute;
-  width: 30px;
-  height: 30px;
-  top: -30px;
-  left: -50px;
-  z-index: -1;
-}
-
-
-@media (max-width: 872px){
-  .first-section{
-    grid-template-columns: 1fr;
-  }
-
-  .img-perfil{
-    max-width: 150px;
-  }
-
-  h2{
-    overflow-wrap: break-word;
-  }
-} */
+@import './experience.css';
+@import './education.css';
