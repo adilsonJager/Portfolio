@@ -1,6 +1,8 @@
 .education{
   background: #141414;
   color: #ffff;
+  position: relative;
+  border-bottom: 3px forestgreen solid;
 }
 
 .education-conteiner{
@@ -13,7 +15,7 @@
 }
 
 .education-conteiner .sub-title{
-  color: #4D4D4D;
+  color: #8C8C8C;
   justify-self: center;
   align-self: center;
 }
@@ -118,4 +120,16 @@ h3::before{
   display: flex;
   justify-content: space-between;
 } 
+
+.education-conteiner::after{
+
+  content: "";
+  display: block;
+  width: 130px;
+  height: 100px;
+  background: url("../img/detalhe.svg") no-repeat center;
+  position: absolute;
+  bottom: -50px;
+  left: 20px;
+}
 
